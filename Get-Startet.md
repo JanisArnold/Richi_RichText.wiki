@@ -1,5 +1,5 @@
-# Richi Documentation
-## get startet
+# Get startet
+## Quickstart
 To use Richi you have to use the code below:
 
 ```html
