@@ -8,7 +8,7 @@ To use Richi you have to use the code below:
   <p>Some Text</p> 
 </div>
 
-//add the script Tag before the closing body tag
+//add the script tag whitch the Richi script
 <script src="https://cdn.jsdelivr.net/gh/janis-5/Richi_RichText@0.2.1/richi.js"></script>
 
 //create Richi whith the given ID from the container
